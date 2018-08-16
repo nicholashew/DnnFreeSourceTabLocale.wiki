@@ -6,6 +6,6 @@ Welcome to the DnnFreeSourceTabLocale wiki!
 
 ## Usage
 
-- [Create a Localized BreadCrumbs](https://github.com/nicholashew/DnnFreeSourceTabLocale/wiki/BreadCrumbs-Localization)
+- [Create a Localized BreadCrumbs](https://github.com/nicholashew/DnnFreeSourceTabLocale/wiki/Create-a-Localized-BreadCrumbs)
 - [Create a Localized Menu](https://github.com/nicholashew/DnnFreeSourceTabLocale/wiki/Create-Localized-DDRMenu)
 - [SEO Localization](https://github.com/nicholashew/DnnFreeSourceTabLocale/wiki/SEO-Localization)
