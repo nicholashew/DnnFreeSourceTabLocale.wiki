@@ -6,6 +6,8 @@ Welcome to the DnnFreeSourceTabLocale wiki!
 
 ## Usage
 
-- [Create a Localized BreadCrumbs](https://github.com/nicholashew/DnnFreeSourceTabLocale/wiki/Create-Localized-Breadcrumbs)
-- [Create a Localized Menu](https://github.com/nicholashew/DnnFreeSourceTabLocale/wiki/Create-Localized-DDRMenu)
+- [Breadcrumnbs](https://github.com/nicholashew/DnnFreeSourceTabLocale/wiki/Create-Localized-Breadcrumbs)
+  - [Add Breadcrumbs Skin Object](https://github.com/nicholashew/DnnFreeSourceTabLocale/wiki/Create-Localized-Breadcrumbs#breadcrumbs-theme-object)
+  - [Create Custom Breadcrumnbs](https://github.com/nicholashew/DnnFreeSourceTabLocale/wiki/Create-Localized-Breadcrumbs#custom-breadcrumbs)
+- [Create Localized DDRMenu](https://github.com/nicholashew/DnnFreeSourceTabLocale/wiki/Create-Localized-DDRMenu)
 - [SEO Localization](https://github.com/nicholashew/DnnFreeSourceTabLocale/wiki/SEO-Localization)
