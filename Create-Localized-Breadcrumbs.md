@@ -1,3 +1,20 @@
+## Breadcrumbs Theme Object
+
+Configure breadcrumbs render layout from `Breadcrumbs Settings`. 
+
+![temo](https://user-images.githubusercontent.com/3435332/44322991-8a6e7a80-a482-11e8-9683-8aa2e46575e0.gif)
+
+Add breadcrumbs theme object in the Skin Layout Template
+
+```aspx
+<%@ Control language="vb" AutoEventWireup="false" Explicit="True" Inherits="DotNetNuke.UI.Skins.Skin" %>
+<%@ Register TagPrefix="dnn" TagName="FreeSourceTabLocaleBreadcrumb" Src="~/DesktopModules/FreeSource_TabLocale/Breadcrumb.ascx" %>
+
+<dnn:FreeSourceTabLocaleBreadcrumb runat="server" ID="FreeSourceTabLocaleBreadcrumb" />
+<div id="ContentPane" runat="server"></div>
+```
+
+## Custom Breadcrumbs
 
 ```cs
 using DotNetNuke.Entities.Portals;
