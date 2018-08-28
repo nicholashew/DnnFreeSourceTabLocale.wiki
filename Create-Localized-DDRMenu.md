@@ -39,11 +39,11 @@ namespace Sample
 
         List<MenuNode> INodeManipulator.ManipulateNodes(List<MenuNode> nodes, PortalSettings portalSettings)
         {
-            LocalizedNodes(ref nodes);
+            LocaliseNodes(ref nodes);
             return nodes;
         }
 
-        void LocalizedNodes(ref List<MenuNode> nodes)
+        void LocaliseNodes(ref List<MenuNode> nodes)
         {
             if (nodes != null)
             {
@@ -69,7 +69,7 @@ namespace Sample
                     if (node.HasChildren())
                     {
                         List<MenuNode> childNodes = node.Children;
-                        LocalizedNodes(ref childNodes);
+                        LocaliseNodes(ref childNodes);
                         node.Children = childNodes;
                     }
                 }
